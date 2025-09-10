@@ -1,0 +1,10 @@
+GET http://localhost:7071/api/role/job001
+Accept: text/plain
+
+### Swagger UI
+GET http://localhost:7071/docs
+Accept: text/html
+
+### OpenAPI Spec
+GET http://localhost:7071/openapi.json
+Accept: application/json

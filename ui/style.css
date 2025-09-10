@@ -1,0 +1,45 @@
+body {
+  font-family: sans-serif;
+  background: #f9f9f9;
+  margin: 0;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+button {
+  margin-right: 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#connectBtn {
+  background: #2d89ef;
+  color: white;
+}
+
+#disconnectBtn {
+  background: #d9534f;
+  color: white;
+}
+
+#status {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+pre {
+  background: #eee;
+  padding: 1rem;
+  border-radius: 8px;
+  min-height: 100px;
+}
